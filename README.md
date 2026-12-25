@@ -16,7 +16,7 @@
 [![ConstellationCore v1.6.0](https://img.shields.io/badge/ConstellationCore-v1.6.0%20(6%2F12%20Pillars)-0D7A44)](artifacts/constellation_core_pin.json)
 [![Golden Parity](https://img.shields.io/badge/Golden%20Vectors-128%2F128%20(r%3D1.0)-7C3AED)](artifacts/parity_receipt.json)
 [![Dual TCB](https://img.shields.io/badge/Tier--1%20Dual%20TCB-0.5412%25-C5221F)](docs/TRUSTED_BASE.md)
-[![License](https://img.shields.io/badge/License-MIT%20%7C%20CC0%20%7C%20CC--BY--4.0-465366)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641149.svg)](https://doi.org/10.5281/zenodo.25641149)
 
 Pure-`Init` Lean `4.37.0` (`0` Mathlib, `0 sorry`, `0 native_decide`, `0 Classical.choice`, `0 Quot.sound`, axioms strictly $`\subseteq \{\mathrm{propext}\}`$) formal verification and stdlib-only Python exact-rational / outward-interval reference engine for **Tian Bai and Aaditya Ramdas ([`arXiv:2610.35821`](https://arxiv.org/abs/2610.35821))**, *"A uniform improvement to conformal risk control via a generalization of e-closure"*.
 

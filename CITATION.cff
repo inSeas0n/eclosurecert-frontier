@@ -4,6 +4,14 @@ type: software
 title: "EClosureCert: Pure-Init Lean 4.37.0 Verification of Generalized e-Closure, Recertified Conformal Risk Control & Randomized e-BH (arXiv:2610.35821)"
 version: "1.0.0"
 date-released: "2026-12-25"
+doi: "10.5281/zenodo.25641149"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25641149"
+    description: "Zenodo archival DOI for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25641148"
+    description: "Zenodo concept DOI representing all versions (latest release)"
 license:
   - "MIT"
   - "CC0-1.0"
