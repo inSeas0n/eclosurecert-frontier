@@ -1,0 +1,47 @@
+{
+  "agreement_rate": 1.0,
+  "max_abs_drift": 0.0,
+  "mismatches": [],
+  "paper_arxiv": "2610.35821",
+  "passed_vectors": 128,
+  "pearson_r": 1.0,
+  "per_family": {
+    "charge_accounting_identities": {
+      "passed": 16,
+      "total": 16
+    },
+    "crc_loo_equal_share": {
+      "passed": 16,
+      "total": 16
+    },
+    "eclosure_menu": {
+      "passed": 16,
+      "total": 16
+    },
+    "nonconvex_grid_sweep": {
+      "passed": 16,
+      "total": 16
+    },
+    "rcebh_minorant_lp_duality": {
+      "passed": 16,
+      "total": 16
+    },
+    "rem44_and_interval_gate": {
+      "passed": 16,
+      "total": 16
+    },
+    "ruebh_vs_uebh_dominance": {
+      "passed": 16,
+      "total": 16
+    },
+    "two_type_iter_contraction": {
+      "passed": 16,
+      "total": 16
+    }
+  },
+  "scalar_comparisons": 1751,
+  "schema_version": "eclosurecert.parity_receipt.v1",
+  "status": "PASS",
+  "total_vectors": 128,
+  "vectors_sha256": "990aa3c473ae6f4704ecada780885512b76621837b5c319e51a5b6bf16a91cac"
+}

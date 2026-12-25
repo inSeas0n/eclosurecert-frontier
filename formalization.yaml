@@ -1,0 +1,252 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "EClosureCert: Pure-Init Lean 4.37.0 Verification of Generalized e-Closure, Recertified Conformal Risk Control & Randomized e-BH (arXiv:2610.35821)"
+  description: >-
+    Pure Init-only Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal verification
+    and stdlib-only Python exact-rational / outward-interval reference engine for Tian Bai and
+    Aaditya Ramdas (arXiv:2610.35821), "A uniform improvement to conformal risk control via a
+    generalization of e-closure" (2026-10-26). Consumes verbatim vendored `ConstellationCore
+    v1.6.0` (DOI 10.5281/zenodo.25638756; `RatQ`, `LinAlg`, `CertComb`, `WireJson`,
+    `PairwiseWitness`, `BugCert`; 39 canon references, 0 duplicate candidates, `PIN_VERIFIED`)
+    to formalize all five pillars: P1 Theorem 2.1 generalized e-closure equivalence and closure
+    laws (Eqs. 2.1-2.7), Proposition 2.2 conditional recertification (Eqs. 2.8-2.9), and
+    witnesses W1-W2; P2 Lemma 3.1 / Theorem 3.2 LOO CRC equal-share recertification (Eqs.
+    3.5-3.8), Lemma B.2 / Theorem 3.5 / Proposition 3.6 convex contraction `rho = n/(n+1)` and
+    fixed-point iff admissibility (Eqs. 3.9-3.12), Table 1 exact two-type recurrence & limit
+    admissibility, and witnesses W3-W4; P3 Proposition 3.7 count-weighted nonconvex sweep (Eq.
+    3.13), Appendix B.5 discrete-grid fixed-point trap W5, and Sections 4.1-4.3 e-BH singleton
+    collapse & exact arbitrary-K charge accounting identities + W6; P4 Lemma C.1 / Proposition
+    4.1 closed-form RU-eBH validity, U-eBH dominance & stochastic maximality (Alg. 2, Eq. 4.5),
+    Lemmas C.4-C.6 / Proposition 4.2 O(K) greatest-convex-minorant RC-eBH arbitrary-K all-2^K-1
+    subset validity, RU-eBH dominance & arbitrary-(K,M) LP-duality optimality (Eqs. 4.6-4.8),
+    witnesses W7-W8 (0 LP gap), and Remark 4.4 random-T selective-inference boundary; and P5
+    outward IEEE-754 interval gate soundness, EC09 compositional 5-pillar safety, EC10
+    Anti-Goodhart Dual-TCB dominance, W1-W8 pairwise separation, and 8/8 `BugCert` disproofs
+    (`B01`-`B08`). Across 26 positive Pure-Init Lean modules under `lean/` (`lake_dir = "lean"`,
+    25 project-owned + 1 verbatim vendored `ConstellationCoreSingle.lean`, 86/86 Lake jobs),
+    proves 198 audited project-owned public theorems (38 zero-axiom `[]`, 160 `[propext]`, 0
+    `Classical.choice`, 0 `Quot.sound`) plus 296 vendored canon theorems (494 public theorems
+    total), restates 42 anonymous headline examples with 42 `#guard_msgs` axiom pins (`6 []`,
+    `36 [propext]`) in `lean/Challenge.lean`, refutes 8/8 lowercase failing negative controls
+    (`lean/neg/neg_01..08.lean`), verifies 128/128 Lean-emitted balanced golden vectors
+    bit-for-bit against `python/eclosure_engine.py` (`agreement_rate = 1.0`, `pearson_r = 1.0`,
+    `max_abs_drift = 0.0`, `0.0` LP duality gap), passes 4/4 red-team classes (`RT1-RT4`;
+    10,000 paired trials), runs strictly read-only dual Channel-1 Connectome audits (`?mode=ro`,
+    0 external writes, 0 B GPU), and enforces an Anti-Goodhart Dual-TCB Tier-1 boundary of
+    0.5412% (47 / 8,684 project-owned LOC excluding 4,492 LOC vendored canon; 13,176 full-repo
+    LOC, full-repo ratio 0.3567%, 0-LOC delta vs. `rc trust-audit boundary`).
+  authors:
+    - "Jordan D. Endres"
+  responsible_maintainers:
+    - "Jordan D. Endres"
+  license: "MIT AND CC0-1.0 AND CC-BY-4.0"
+
+classification:
+  arxiv:
+    - "stat.ME"
+    - "math.ST"
+    - "cs.LG"
+    - "cs.LO"
+  msc2020:
+    - "62G10"
+    - "62C15"
+    - "90C05"
+    - "68V15"
+
+sources:
+  - title: "A uniform improvement to conformal risk control via a generalization of e-closure"
+    authors:
+      - "Tian Bai"
+      - "Aaditya Ramdas"
+    id: "https://arxiv.org/abs/2610.35821"
+    type: "preprint"
+    location: "Theorems 2.1, 3.2, 3.5, Propositions 2.2, 3.6, 3.7, 4.1, 4.2, Lemmas 3.1, B.2, C.1, C.4-C.6, Remark 4.4, Algorithms 1-2, Table 1, and Appendices B-C"
+    relationship: "formalizes"
+    license: "arXiv"
+    author_endorsement: "none"
+    note: "Primary theoretical reference formalized in Pure-Init Lean 4.37.0 (198 audited project-owned public theorems across P1-P5, 8 BugCert disproofs B01-B08, and sharpness witnesses W1-W8) and verified 1:1 against 128 balanced golden vectors."
+  - title: "ConstellationCore v1.6.0: Shared Pure-Init Lean 4 Verification Canon (RatQ, LinAlg, CertComb, WireJson, PairwiseWitness, BugCert)"
+    authors:
+      - "Jordan D. Endres"
+    id: "https://doi.org/10.5281/zenodo.25638756"
+    type: "software"
+    location: "dist/ConstellationCoreSingle.lean (vendored verbatim at lean/Vendor/ConstellationCoreSingle.lean)"
+    relationship: "builds-on"
+    license: "MIT"
+    author_endorsement: "none"
+    note: "Verbatim unmodified shared canon (246,695 B, 4,492 stripped code LOC / 5,525 raw lines, 296 public canon theorems, commit 6ef47419b983a5acbe5f3e34ded077ec5ae4ff17, SHA-256 aa3d18ed6de75b19050bd8e0b7acca3351fb356badb751b01542c44d2dffefe1), excluded from the project-owned Tier-1 TCB denominator."
+
+related_formalizations:
+  - id: "https://doi.org/10.5281/zenodo.25638756"
+    relationship: "builds-on"
+    note: >-
+      Consumes ConstellationCore v1.6.0 across 6/12 pillars (RatQ, LinAlg, CertComb, WireJson,
+      PairwiseWitness, BugCert; 39 canon references, 0 duplicate candidates) for exact rational
+      arithmetic, finite linear algebra sums, compositional checkers, LF-safe JSON serialization,
+      pairwise witness separation, and BugCert disproofs.
+  - id: "https://github.com/pmhayden/passive-quantum-memory"
+    relationship: "other"
+    note: >-
+      Structural alignment with the Palomar minimal-import Challenge.lean, formalization.yaml
+      (v0.4), and comparator.json multi-kernel replay convention.
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini 4 Neon (XHigh)"
+      framework: "Antigravity"
+      tool_setup: >-
+        Pure-Init Lean 4.37.0 Lake build (`lake_dir = "lean"`), `#guard_msgs` exact axiom pinning,
+        8/8 `BugCert` disproofs (`B01-B08`), 8/8 lowercase failing negative controls
+        (`lean/neg/neg_01..08.lean`), Lean-to-Python exact golden-vector parity (128 balanced
+        vectors across 8 families), stdlib-only Python exact rational + outward IEEE-754 interval
+        engine (`python/eclosure_engine.py`), 4-class red-team suite (`RT1-RT4`), strictly
+        read-only dual Channel-1 Connectome audit, 8/8 Anti-Goodhart Dual-TCB self-tests, and
+        multi-kernel paranoid replay
+      cost:
+        hardware: "CPU-only Lean 4.37.0 + Python 3 verification (0 B GPU)"
+  notes: >-
+    Research direction, specification architecture, and verification gates were directed and
+    reviewed by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon
+    (XHigh); all Lean 4.37.0 proofs, negative controls, BugCert disproofs, golden-vector parity
+    checks, and independent kernel replays were machine-verified. Independent personal research by
+    Jordan D. Endres; not affiliated with, endorsed by, or sponsored by Tian Bai, Aaditya Ramdas,
+    Carnegie Mellon University, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature /
+    Nature Portfolio.
+
+status:
+  scope: >-
+    Covers 26 positive Pure-Init Lean 4.37.0 modules under `lean/` (`lake_dir = "lean"`: 25
+    project-owned modules + 1 verbatim vendored `ConstellationCoreSingle.lean`; 86/86 Lake jobs,
+    0 `sorry`, 0 Mathlib), 8 lowercase failing negative controls (`lean/neg/neg_01..08.lean`),
+    128 Lean-emitted balanced golden vectors (`agreement_rate = 1.0`, `pearson_r = 1.0`,
+    `max_abs_drift = 0.0`, `0.0` LP duality gap), stdlib-only Python
+    `python/{eclosure_engine,verify_parity,redteam_suite}.py`, read-only
+    `scripts/channel1_connectome_eclosure_audit.py`, and 13 pytest unit/red-team/governance tests.
+    `lean/VerifyAxioms.lean` audits all 198 project-owned public theorems (38 `[]`, 160
+    `[propext]`, 0 `Classical.choice`, 0 `Quot.sound`; plus 296 vendored canon = 494 public
+    theorems total). `lean/Challenge.lean` restates 42 anonymous headline examples and axiom-pins
+    42 headline theorems (6 `[]`, 36 `[propext]`, 0 `Classical.choice`, 0 `Quot.sound`, 0
+    `sorryAx`, 0 `native_decide`).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+  challenge_file: "lean/Challenge.lean"
+  verification_command: "python scripts/verify_all.py --strict"
+  main_results:
+    - declaration: "EClosureCert.Proofs.thm21_certified_selection_valid"
+      file: "lean/EClosureCert/Proofs/GeneralizedEClosure.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.thm21_certified_menu_envelope_bound"
+      file: "lean/EClosureCert/Proofs/GeneralizedEClosure.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.thm21_canonical_e_valid_spec"
+      file: "lean/EClosureCert/Proofs/GeneralizedEClosure.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.thm21_valid_menu_iff_certified"
+      file: "lean/EClosureCert/Proofs/GeneralizedEClosure.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.thm21_closure_laws"
+      file: "lean/EClosureCert/Proofs/GeneralizedEClosure.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.thm21_eq27_certified_fixed_point"
+      file: "lean/EClosureCert/Proofs/GeneralizedEClosure.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.prop22_conditional_recertification_spec"
+      file: "lean/EClosureCert/Proofs/GeneralizedEClosure.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.prop22_recertified_evalue_valid"
+      file: "lean/EClosureCert/Proofs/GeneralizedEClosure.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.lem31_loo_validity_iff"
+      file: "lean/EClosureCert/Proofs/CrcRecertification.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.thm32_equal_share_budgets_sum"
+      file: "lean/EClosureCert/Proofs/CrcRecertification.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.thm32_equal_share_recert_valid"
+      file: "lean/EClosureCert/Proofs/CrcRecertification.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.lemB2_prop36_convex_one_step_feasible"
+      file: "lean/EClosureCert/Proofs/CrcRecertification.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.thm35_prop36_geometric_contraction_rate"
+      file: "lean/EClosureCert/Proofs/CrcRecertification.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.thm35_fixed_point_iff_admissible"
+      file: "lean/EClosureCert/Proofs/CrcRecertification.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.twoType_table1_exact_values"
+      file: "lean/EClosureCert/Proofs/CrcRecertification.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.twoType_limit_admissible"
+      file: "lean/EClosureCert/Proofs/CrcRecertification.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.prop37_count_weighted_update_iff"
+      file: "lean/EClosureCert/Proofs/NonconvexAndAccounting.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.w5_discrete_grid_fixed_point_trap"
+      file: "lean/EClosureCert/Proofs/NonconvexAndAccounting.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.sec41_ebh_singleton_collapse"
+      file: "lean/EClosureCert/Proofs/NonconvexAndAccounting.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.sec43_charge_accounting_identity"
+      file: "lean/EClosureCert/Proofs/NonconvexAndAccounting.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.sec43_expected_rejections_identities"
+      file: "lean/EClosureCert/Proofs/NonconvexAndAccounting.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.lemC1_prop41_ruebh_valid_and_tails"
+      file: "lean/EClosureCert/Proofs/RandomizedEbh.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.prop41_ruebh_dominates_uebh"
+      file: "lean/EClosureCert/Proofs/RandomizedEbh.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.prop41_ruebh_stochastically_largest"
+      file: "lean/EClosureCert/Proofs/RandomizedEbh.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.lemC6_slope_difference_bound"
+      file: "lean/EClosureCert/Proofs/RandomizedEbh.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.prop42_rcebh_all_subsets_valid"
+      file: "lean/EClosureCert/Proofs/RandomizedEbh.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.prop42_rcebh_dominates_ruebh"
+      file: "lean/EClosureCert/Proofs/RandomizedEbh.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.prop42_rcebh_lp_duality_optimality"
+      file: "lean/EClosureCert/Proofs/RandomizedEbh.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.w8_rcebh_strictly_dominates_ruebh_with_zero_lp_gap"
+      file: "lean/EClosureCert/Proofs/RandomizedEbh.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.rem44_random_T_rcebh_fails_while_ruebh_holds"
+      file: "lean/EClosureCert/Proofs/RandomizedEbh.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.outwardLeGate_sound"
+      file: "lean/EClosureCert/Proofs/CompositionalSafety.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.checkAllUpperBounds_sound"
+      file: "lean/EClosureCert/Proofs/CompositionalSafety.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.ec10_dual_tcb_dominance"
+      file: "lean/EClosureCert/Proofs/CompositionalSafety.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.Proofs.pairwise_w1_to_w8_strictly_distinct"
+      file: "lean/EClosureCert/Proofs/CompositionalSafety.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.BugInjection.ec_all_eight_bug_slots_verified"
+      file: "lean/EClosureCert/BugInjection/All.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.BugInjection.ec_all_eight_bugs_disproved"
+      file: "lean/EClosureCert/BugInjection/All.lean"
+      sorry_count: 0
+    - declaration: "EClosureCert.eclosurecert_frontier_complete_pack"
+      file: "lean/EClosureCert.lean"
+      sorry_count: 0

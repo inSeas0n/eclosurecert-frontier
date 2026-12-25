@@ -1,0 +1,158 @@
+{
+  "schema_version": "eclosurecert.verify_all.v1",
+  "paper_arxiv": "2610.35821",
+  "ok": true,
+  "strict": true,
+  "vendor_pin": {
+    "ok": true,
+    "version": "1.6.0",
+    "sha256": "aa3d18ed6de75b19050bd8e0b7acca3351fb356badb751b01542c44d2dffefe1",
+    "bytes": 246695
+  },
+  "lean_verification": {
+    "ok": true,
+    "lake_build_ok": true,
+    "verify_axioms_rc": 0,
+    "challenge_rc": 0,
+    "verify_axioms_pins": 198,
+    "challenge_pins": 42,
+    "namespace_axiom_splits": {
+      "EClosureCert": [
+        1,
+        1
+      ],
+      "EClosureCert.BugInjection": [
+        1,
+        2
+      ],
+      "EClosureCert.BugInjection.B01": [
+        5,
+        0
+      ],
+      "EClosureCert.BugInjection.B02": [
+        4,
+        0
+      ],
+      "EClosureCert.BugInjection.B03": [
+        4,
+        0
+      ],
+      "EClosureCert.BugInjection.B04": [
+        4,
+        0
+      ],
+      "EClosureCert.BugInjection.B05": [
+        0,
+        4
+      ],
+      "EClosureCert.BugInjection.B06": [
+        0,
+        4
+      ],
+      "EClosureCert.BugInjection.B07": [
+        0,
+        4
+      ],
+      "EClosureCert.BugInjection.B08": [
+        0,
+        4
+      ],
+      "EClosureCert.Core": [
+        8,
+        88
+      ],
+      "EClosureCert.Proofs": [
+        11,
+        53
+      ]
+    },
+    "disallowed_axioms": []
+  },
+  "golden_vectors_parity": {
+    "ok": true,
+    "emitted_sha256": "990aa3c473ae6f4704ecada780885512b76621837b5c319e51a5b6bf16a91cac",
+    "disk_sha256": "990aa3c473ae6f4704ecada780885512b76621837b5c319e51a5b6bf16a91cac",
+    "total_vectors": 128,
+    "passed_vectors": 128,
+    "scalar_comparisons": 1751,
+    "agreement_rate": 1.0,
+    "pearson_r": 1.0,
+    "max_abs_drift": 0.0
+  },
+  "negative_controls": {
+    "ok": true,
+    "total": 8,
+    "passed": 8,
+    "results": [
+      {
+        "file": "neg_01_thm21_w1_invalid_e_claimed_valid.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_02_prop22_w2_overspend_claimed_valid.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_03_thm32_w3_missing_share_claimed_loo_valid.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_04_appb5_w4_incomparable_min_claimed_valid.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_05_prop37_w5_grid_fixed_point_claimed_admissible.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_06_prop41_w7_uebh_claimed_dominates_ruebh.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_07_prop42_w8_ruebh_claimed_dominates_rcebh.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_08_rem44_random_T_rcebh_claimed_valid.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      }
+    ]
+  },
+  "dual_tcb": {
+    "ok": true,
+    "disk_receipt_parity_ok": true,
+    "anti_goodhart_vendor_excluded": true,
+    "tier1_spec_loc": 47,
+    "project_owned_loc": 8684,
+    "tier1_percent": 0.5412,
+    "vendored_canon_loc": 4492,
+    "full_repo_loc": 13176,
+    "self_test_passed": 8,
+    "self_test_total": 8
+  },
+  "comparator": {
+    "ok": true,
+    "comparator_hash": "ad49713308b7ad2e8b60a9d5927cd4bdff86544251543b688317b37d38eb8b00",
+    "theorem_count": 42
+  },
+  "redteam_suite": {
+    "ok": true
+  },
+  "channel1_audit": {
+    "ok": true
+  },
+  "hygiene": {
+    "ok": true,
+    "root_lean_toolchain_absent": true,
+    "crlf_files": [],
+    "leaks": []
+  }
+}

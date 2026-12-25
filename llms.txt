@@ -1,0 +1,18 @@
+# EClosureCert — Pure-Init Lean 4.37.0 Verification of Generalized e-Closure, Recertified CRC & Randomized e-BH (`arXiv:2610.35821`)
+> Formal 5-pillar proofs (P1-P5), 8 BugCert disproofs (B01-B08), stdlib-only Python exact-rational/outward-interval engine, 4-class red-team suite (RT1-RT4), and strictly read-only dual Channel-1 Connectome audit for Tian Bai & Aaditya Ramdas (arXiv:2610.35821), consuming verbatim ConstellationCore v1.6.0 (RatQ, LinAlg, CertComb, WireJson, PairwiseWitness, BugCert; 39 refs, 0 duplicates).
+> Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; not affiliated with Tian Bai, Aaditya Ramdas, CMU, Google/DeepMind/Alphabet, or Springer Nature.
+> Version: `v1.0.0` (local seal) | Canon: ConstellationCore v1.6.0 (https://doi.org/10.5281/zenodo.25638756)
+
+## Verified Metrics (0 B GPU)
+- Lean 4.37.0 (`lake_dir = "lean"`): 26 positive modules (25 project + 1 vendored `ConstellationCoreSingle.lean` v1.6.0, 86/86 Lake jobs, 0 Mathlib, 0 sorry, 0 native_decide)
+- Theorems: 198 project public (38 `[]`, 160 `[propext]`, 0 Classical.choice, 0 Quot.sound) + 296 canon = 494 total; 0 orphaned Tier-1 specs
+- Palomar `lean/Challenge.lean`: 42 anonymous `example`s, 42 `#guard_msgs` pins (6 `[]`, 36 `[propext]`); `comparator.json` locked across 29 files
+- Golden parity: 128/128 balanced vectors across 8 families (1,751 scalar checks, `agreement_rate = 1.0`, `pearson_r = 1.0`, `max_abs_drift = 0.0`, `0.0` LP duality gap)
+- Anti-Goodhart Dual TCB (36 files, 0-LOC delta vs `rc`): Tier-1 47 LOC (`0.5412% <= 5.00%` of 8,684 project LOC) + Tier-2 1,101 + Proofs 4,916 + Host 2,620 = 8,684; + 4,492 vendor = 13,176 (`0.3567%`)
+- Controls: 8/8 `BugCert` disproofs (`B01-B08`); 8/8 `lean/neg/neg_01..08.lean` kernel refutations (`rc = 1`); 8/8 `trust_audit` self-tests; 4/4 `RT1-RT4` (10k paired trials); 13/13 pytest; 0 `ruff`/`ty`; `rc reuse-audit` `PIN_VERIFIED`
+
+## Key Repo-Relative Files
+- `lean/Challenge.lean` & `lean/EClosureCert/Spec/SecuritySpec.lean`: 42 Palomar pins & 47-LOC Tier-1 spec
+- `lean/EClosureCert/Proofs/{GeneralizedEClosure,CrcRecertification,NonconvexAndAccounting,RandomizedEbh,CompositionalSafety}.lean`: P1-P5 proofs
+- `lean/EClosureCert/BugInjection/{B01..B08,All}.lean`, `python/{eclosure_engine,verify_parity,redteam_suite}.py`
+- `scripts/{channel1_connectome_eclosure_audit,trust_audit,verify_all}.py`, `docs/{REPORT,TRUSTED_BASE}.md`, `comparator.json`, `formalization.yaml`

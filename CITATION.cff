@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use EClosureCert or its Pure-Init Lean 4.37.0 generalized e-closure, recertified CRC, and randomized e-BH proofs and reference engine, please cite it as below."
+type: software
+title: "EClosureCert: Pure-Init Lean 4.37.0 Verification of Generalized e-Closure, Recertified Conformal Risk Control & Randomized e-BH (arXiv:2610.35821)"
+version: "1.0.0"
+date-released: "2026-12-25"
+license:
+  - "MIT"
+  - "CC0-1.0"
+  - "CC-BY-4.0"
+repository-code: "https://github.com/inSeas0n/eclosurecert-frontier"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    email: "jdendres93@gmail.com"
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+keywords:
+  - "e-closure"
+  - "conformal risk control"
+  - "e-values"
+  - "e-BH"
+  - "false discovery rate"
+  - "greatest convex minorant"
+  - "LP duality"
+  - "Lean 4"
+  - "formal verification"
+  - "ConstellationCore"
+  - "Palomar"
+abstract: >-
+  Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal verification and
+  stdlib-only Python exact-rational / outward-interval reference engine for Tian Bai and
+  Aaditya Ramdas (arXiv:2610.35821), "A uniform improvement to conformal risk control via
+  a generalization of e-closure". Consumes verbatim vendored ConstellationCore v1.6.0
+  (DOI 10.5281/zenodo.25638756; RatQ, LinAlg, CertComb, WireJson, PairwiseWitness, BugCert;
+  39 canon refs, 0 duplicates, PIN_VERIFIED) to certify all five pillars (P1-P5): Theorem 2.1
+  generalized e-closure, Proposition 2.2 conditional recertification, Lemma 3.1 / Theorem 3.2
+  LOO CRC equal-share recertification, Lemma B.2 / Theorem 3.5 / Proposition 3.6 convex
+  contraction rho = n/(n+1) and Table 1 two-type admissibility, Proposition 3.7 nonconvex
+  count-weighted sweeps and Appendix B.5 discrete-grid trap, Sections 4.1-4.3 charge
+  accounting, Proposition 4.1 closed-form RU-eBH, Proposition 4.2 O(K) greatest-convex-minorant
+  RC-eBH validity/dominance/LP-duality optimality, Remark 4.4 random-T selective-inference
+  boundary, compositional safety, and Anti-Goodhart Dual-TCB dominance. Proves 198 audited
+  project-owned public theorems (38 zero-axiom [], 160 [propext], 0 Classical.choice, 0
+  Quot.sound) plus 296 vendored canon theorems (494 total), 42 anonymous Challenge.lean
+  examples with 42 #guard_msgs axiom pins, 8/8 BugCert disproofs (B01-B08), 8/8 lowercase
+  failing negative controls (lean/neg/), 128/128 balanced golden vectors verified bit-for-bit
+  against python/eclosure_engine.py (r = 1.0, 0.0 drift, 0.0 LP duality gap), 4/4 red-team
+  classes (RT1-RT4; 10,000 paired trials), strictly read-only dual Channel-1 Connectome audits,
+  and an Anti-Goodhart Dual-TCB Tier-1 specification boundary of 0.5412% (47 / 8,684
+  project-owned LOC; 0.3567% across 13,176 full-repo LOC including 4,492 LOC vendored canon).
+  Independent personal research by Jordan D. Endres with AI assistance from Gemini 4 Neon
+  (XHigh); not affiliated with, endorsed by, or sponsored by Tian Bai, Aaditya Ramdas,
+  Carnegie Mellon University, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature /
+  Nature Portfolio.

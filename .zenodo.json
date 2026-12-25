@@ -1,0 +1,45 @@
+{
+  "title": "EClosureCert: Pure-Init Lean 4.37.0 Verification of Generalized e-Closure, Recertified Conformal Risk Control & Randomized e-BH (arXiv:2610.35821)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Endres, Jordan D.",
+      "orcid": "0009-0007-1081-324X"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Pure-<code>Init</code> Lean 4 (v4.37.0, 0 Mathlib, 0 <code>sorry</code>, 0 <code>native_decide</code>) formal verification and stdlib-only Python exact-rational / outward-interval reference engine grounded in Tian Bai and Aaditya Ramdas (<code>arXiv:2610.35821</code>), <em>A uniform improvement to conformal risk control via a generalization of e-closure</em>. Consuming verbatim vendored <code>ConstellationCore v1.6.0</code> (DOI <code>10.5281/zenodo.25638756</code>; <code>RatQ</code>, <code>LinAlg</code>, <code>CertComb</code>, <code>WireJson</code>, <code>PairwiseWitness</code>, <code>BugCert</code>; 39 canon refs, 0 duplicates), <code>EClosureCert</code> certifies all five pillars (<code>P1</code>–<code>P5</code>): Theorem 2.1 generalized e-closure, Proposition 2.2 conditional recertification, Lemma 3.1 / Theorem 3.2 LOO CRC equal-share recertification, Lemma B.2 / Theorem 3.5 / Proposition 3.6 convex contraction <code>rho = n/(n+1)</code> and Table 1 admissibility, Proposition 3.7 count-weighted nonconvex sweeps and Appendix B.5 discrete-grid trap, Sections 4.1–4.3 exact charge accounting, Proposition 4.1 closed-form <code>RU-eBH</code>, Proposition 4.2 <code>O(K)</code> greatest-convex-minorant <code>RC-eBH</code> validity/dominance/LP-duality optimality, Remark 4.4 random-<code>T</code> selective-inference boundary, compositional safety, and Anti-Goodhart Dual-TCB dominance.</p><p>Across 26 positive Pure-<code>Init</code> Lean modules under <code>lean/</code> (25 project-owned + 1 verbatim vendored <code>ConstellationCoreSingle.lean</code>, 86/86 Lake jobs), the campaign establishes <strong>198</strong> audited project-owned public theorems (<strong>38</strong> zero-axiom <code>[]</code>, <strong>160</strong> <code>[propext]</code>, 0 <code>Classical.choice</code>, 0 <code>Quot.sound</code>) plus <strong>296</strong> vendored canon theorems (<strong>494</strong> public theorems total), <strong>42</strong> anonymous headline restatements with <strong>42</strong> <code>#guard_msgs</code> axiom pins in <code>lean/Challenge.lean</code>, <strong>8/8</strong> <code>BugCert</code> assumption-violation disproofs (<code>B01</code>–<code>B08</code>), <strong>8/8</strong> lowercase failing negative controls under <code>lean/neg/</code>, and <strong>128/128</strong> Lean-emitted balanced golden vectors verified bit-for-bit against <code>python/eclosure_engine.py</code> (<code>agreement_rate = 1.0</code>, <code>pearson_r = 1.0</code>, <code>max_abs_drift = 0.0</code>, <code>0.0</code> LP duality gap), alongside <strong>4/4</strong> red-team classes (<code>RT1</code>–<code>RT4</code>; 10,000 paired trials) and a strictly read-only dual Channel-1 Connectome audit. Anti-Goodhart Dual-TCB accounting places Tier-1 specifications at <strong>0.5412%</strong> (47 / 8,684 project-owned code LOC; 4-strata disjoint sum 47 + 1,101 + 4,916 + 2,620 = 8,684 LOC, excluding 4,492 LOC vendored canon; 5-strata repo total 13,176 LOC, full-repo ratio 0.3567%, 0-LOC delta vs. <code>rc trust-audit boundary</code>).</p><p><strong>Attribution &amp; Non-Affiliation:</strong> Independent personal research by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon (XHigh); all Lean proofs, negative controls, BugCert disproofs, golden-vector parity checks, and independent kernel audits were machine-verified. Not affiliated with, endorsed by, or sponsored by Tian Bai, Aaditya Ramdas, Carnegie Mellon University, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Code is licensed MIT, data/receipts CC0-1.0, and documentation CC-BY-4.0.</p>",
+  "keywords": [
+    "e-closure",
+    "conformal risk control",
+    "e-values",
+    "e-BH",
+    "false discovery rate",
+    "greatest convex minorant",
+    "LP duality",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jordanendres.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25638756",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.35821",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

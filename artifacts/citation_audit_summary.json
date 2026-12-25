@@ -1,0 +1,109 @@
+{
+  "schema_version": "eclosurecert.citation_audit.v1",
+  "ok": true,
+  "status": "CORRECT",
+  "manuscript": "docs/REPORT.md",
+  "parse_model": "gemini-4-neon-xhigh",
+  "compare_model": "gemini-4-neon-xhigh",
+  "claim_model": "gemini-4-neon-xhigh",
+  "total_references": 8,
+  "academic_references": 7,
+  "software_references_skipped": 1,
+  "verified_correct": 7,
+  "fabricated_references": 0,
+  "unresolved_count": 0,
+  "minor_inconsistency": 0,
+  "major_inconsistency": 0,
+  "needs_web_search": 0,
+  "claim_entailment": {
+    "checked_total": 101,
+    "supported": 67,
+    "contradicted": 0,
+    "inconclusive": 18,
+    "no_fulltext": 16,
+    "wording_clarifications_applied": 4,
+    "note": "7/7 academic references verified CORRECT via OpenAlex/CrossRef (ref-8 ConstellationCoreSingle.lean v1.6.0 software artifact skipped per citation-checker schema and verified via local SHA-256 pin). Across 6 downloaded open-access arXiv full-text PDFs (ref-1..ref-6; ref-7 JRSSB 1995 closed-access), 67/101 claims were SUPPORTED, 0 CONTRADICTED, 16 NO_FULLTEXT (ref-7 + ref-8), and 18 INCONCLUSIVE (primarily PDF excerpt appendix omissions in ref-1 plus 4 wording nuances on closure improvement, weak vs. strict CRC dominance, pointwise Prop. 2.2 sufficient condition, and Remark 4.4 random-T attribution—all 4 clarified in docs/REPORT.md)."
+  },
+  "references": [
+    {
+      "ref_id": "ref-1",
+      "citation": "Bai & Ramdas (2026), arXiv:2610.35821",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W7223858958",
+      "doi": "10.48550/arxiv.2610.35821",
+      "fulltext_checked": true,
+      "fulltext_source": "arxiv"
+    },
+    {
+      "ref_id": "ref-2",
+      "citation": "Angelopoulos, Bates, Fisch, Lei & Schuster (2024), ICLR 2024 / arXiv:2208.02814",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W4290055968",
+      "doi": "10.48550/arxiv.2208.02814",
+      "fulltext_checked": true,
+      "fulltext_source": "arxiv"
+    },
+    {
+      "ref_id": "ref-3",
+      "citation": "Wang & Ramdas (2022), JRSSB 84(3):822-852",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W4205987659",
+      "doi": "10.1111/rssb.12489",
+      "fulltext_checked": true,
+      "fulltext_source": "arxiv"
+    },
+    {
+      "ref_id": "ref-4",
+      "citation": "Xu & Ramdas (2023), arXiv:2305.11126",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W4377164390",
+      "doi": "10.48550/arxiv.2305.11126",
+      "fulltext_checked": true,
+      "fulltext_source": "arxiv"
+    },
+    {
+      "ref_id": "ref-5",
+      "citation": "Xu, Solari, Fischer, de Heide, Ramdas & Goeman (2025), arXiv:2509.02517",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W4416711903",
+      "doi": "10.48550/arxiv.2509.02517",
+      "fulltext_checked": true,
+      "fulltext_source": "arxiv"
+    },
+    {
+      "ref_id": "ref-6",
+      "citation": "Vovk & Wang (2021), Annals of Statistics 49(3):1736-1754",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W3087003407",
+      "doi": "10.1214/20-aos2020",
+      "fulltext_checked": true,
+      "fulltext_source": "arxiv"
+    },
+    {
+      "ref_id": "ref-7",
+      "citation": "Benjamini & Hochberg (1995), JRSSB 57(1):289-300",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W2110065044",
+      "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+      "fulltext_checked": false,
+      "fulltext_source": null
+    },
+    {
+      "ref_id": "ref-8",
+      "citation": "Endres (2026), ConstellationCoreSingle.lean v1.6.0, Zenodo 10.5281/zenodo.25638756",
+      "status": "SKIPPED",
+      "matched_source": "local_pin_sha256",
+      "openalex_id": null,
+      "doi": "10.5281/zenodo.25638756",
+      "fulltext_checked": false,
+      "fulltext_source": null
+    }
+  ]
+}

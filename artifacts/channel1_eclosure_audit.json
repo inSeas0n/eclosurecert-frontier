@@ -1,0 +1,139 @@
+{
+  "crc_calibration_bridge": {
+    "all_loo_risks_valid": true,
+    "alpha": [
+      1,
+      10
+    ],
+    "domains": {
+      "frontier_discovery": 9,
+      "harness2_plan": 39,
+      "radar": 20,
+      "reflex_ab": 7
+    },
+    "dominance_chain_verified": true,
+    "env_unused_budget_float": 0.5885,
+    "iter_trace": [
+      {
+        "k": 1,
+        "lambda": [
+          3,
+          4
+        ],
+        "lambda_float": 0.75,
+        "mean_loo_risk": 0.092257
+      },
+      {
+        "k": 2,
+        "lambda": [
+          3,
+          4
+        ],
+        "lambda_float": 0.75,
+        "mean_loo_risk": 0.092257
+      },
+      {
+        "k": 3,
+        "lambda": [
+          3,
+          4
+        ],
+        "lambda_float": 0.75,
+        "mean_loo_risk": 0.092257
+      },
+      {
+        "k": 4,
+        "lambda": [
+          3,
+          4
+        ],
+        "lambda_float": 0.75,
+        "mean_loo_risk": 0.092257
+      },
+      {
+        "k": 5,
+        "lambda": [
+          3,
+          4
+        ],
+        "lambda_float": 0.75,
+        "mean_loo_risk": 0.092257
+      }
+    ],
+    "lambda_crc": [
+      31,
+      40
+    ],
+    "lambda_envelope_crc": [
+      3,
+      4
+    ],
+    "lambda_float_summary": {
+      "crc": 0.775,
+      "envelope_crc": 0.75,
+      "prop37_sweep": 0.75,
+      "recert_alg1_k5": 0.75
+    },
+    "lambda_prop37_sweep": [
+      3,
+      4
+    ],
+    "lambda_recert_alg1_k5": [
+      3,
+      4
+    ],
+    "max_abs_error": [
+      939,
+      1000
+    ],
+    "n_resolved_rows": 75,
+    "prop37_mean_loo_risk": 0.092257
+  },
+  "ev_calibration_source_mode": "live_readonly",
+  "external_writes": 0,
+  "gpu_vram_mib": 0,
+  "ok": true,
+  "paper_arxiv": "2610.35821",
+  "read_only_enforced": true,
+  "reflex_ab_source_mode": "live_readonly",
+  "reflex_ebh_bridge": {
+    "K": 9,
+    "alpha": [
+      1,
+      20
+    ],
+    "alpha_float": 0.05,
+    "ebh_rejections": 6,
+    "expected_dominance_verified": true,
+    "expected_rejections": {
+      "e_bh": 6.0,
+      "rc_ebh": 6.06237,
+      "ru_ebh": 6.020517,
+      "u_ebh": 6.019159
+    },
+    "lp_dual_feasible": true,
+    "lp_dual_mu": [
+      6,
+      1
+    ],
+    "lp_duality_gap": 0.0,
+    "lp_zero_gap_verified": true,
+    "rcebh_hull_vertices": [
+      0,
+      6,
+      9
+    ],
+    "tail_dominance_verified": true,
+    "top_e_values_float": [
+      272.5012,
+      272.5012,
+      84.2626,
+      84.2626,
+      84.2626,
+      84.2626,
+      0.1468,
+      0.1468
+    ]
+  },
+  "schema_version": "eclosurecert.channel1_audit.v1"
+}
